@@ -1,0 +1,7 @@
+playwright
+sqlite-vec
+sentence-transformers
+pydantic
+instructor
+fastapi
+uvicorn

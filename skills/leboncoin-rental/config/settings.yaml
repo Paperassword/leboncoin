@@ -1,0 +1,21 @@
+database_path: "./data/leboncoin-rental.db"
+browser_profile_path: "./profiles/default"
+leboncoin_login_url: "https://auth.leboncoin.fr/login"
+leboncoin_inbox_url: "https://www.leboncoin.fr/messages"
+leboncoin_account_url: "https://www.leboncoin.fr/compte"
+leboncoin_email: "paperassword@hotmail.com"
+leboncoin_password: ""
+leboncoin_email_env: "LEBONCOIN_EMAIL"
+leboncoin_password_env: "LEBONCOIN_PASSWORD"
+leboncoin_login_timeout_ms: "45000"
+# Anti-detection settings
+browser_headless: false
+browser_slow_mo_ms: 120
+min_action_delay_ms: 300
+max_action_delay_ms: 1200
+typing_delay_ms: 35
+llm_config:
+  provider: "openai"
+  model: "qwen3.5-plus"
+  base_url: "https://coding-intl.dashscope.aliyuncs.com/v1"
+  api_key_env: "sk-sp-83e1ce48c9ba4b06817aee0a823b61d9"
